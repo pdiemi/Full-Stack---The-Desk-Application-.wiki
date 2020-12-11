@@ -13,11 +13,11 @@ For this task, the developer was given the boilerplate code and asked to complet
 **Steps taken to fix the bugs:**
 - Since the project used ArrayList collection, the developer also used predefined collection methods to fix the bugs
 - For searching bug:
-     + Found the appropriate comments to code for the searching technique, method searchExpenses()
-     + Fixed the variable typo, changed "leng" to "length"
+     + Found the appropriate comments to code for the searching technique, method _searchExpenses()_
+     + Fixed the variable typo, changed "_leng_" to "_length_"
      + Added code for taking search value from user
-     + Added code for searching technique, used methods ArrayList.contains() and ArrayList.indexOf() to search for the user's input and show the user either index of the search value or the value was not found
+     + Added code for searching technique, used methods _ArrayList.contains()_ and `_ArrayList.indexOf()_` to search for the user's input and show the user either index of the search value or the value was not found
 - For sorting bug:
-     + Found the appropriate comments to code for sorting the predefined array, method sortExpenses()
-     + Fixed the variable typo, changed "arrlength" to "arrLength"
-     + Added code for sorting technique using Collections.sort() and print out the sorted array
+     + Found the appropriate comments to code for sorting the predefined array, method _sortExpenses()_
+     + Fixed the variable typo, changed "_arrlength_" to "_arrLength_"
+     + Added code for sorting technique using _Collections.sort()_ and print out the sorted array
