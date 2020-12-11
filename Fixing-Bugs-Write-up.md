@@ -1,5 +1,7 @@
 **Task:** Fix bugs of the Application
+
 **Developer:** Diemi Pham
+
 **Date:** 11 Dec 2020
 
 For this task, the developer was given the boilerplate code and asked to complete it by fixing the bugs. The boilerplate code was download from [Simplilearn-EDU git repository](https://github.com/Simplilearn-Edu/Full-Stack---The-Desk-Application-.git). 
