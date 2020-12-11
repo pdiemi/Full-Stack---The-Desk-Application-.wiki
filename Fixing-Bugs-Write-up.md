@@ -12,6 +12,7 @@ For this task, the developer was given the boilerplate code and asked to complet
 
 **Steps taken to fix the bugs:**
 - Since the project used `ArrayList` collection, the developer also used predefined collection methods to fix the bugs
+- Ran the program and noticed bugged behaviors
 - For searching bug:
      + Found the appropriate comments to code for the searching technique, method `searchExpenses()`
      + Fixed the variable typo, changed "`leng`" to "`length`"
@@ -21,3 +22,4 @@ For this task, the developer was given the boilerplate code and asked to complet
      + Found the appropriate comments to code for sorting the predefined array, method `sortExpenses()`
      + Fixed the variable typo, changed "`arrlength`" to "`arrLength`"
      + Added code for sorting technique using `Collections.sort()` and print out the sorted array
+- Final ran the program to make sure all documented bugs are fixed
